@@ -1,0 +1,49 @@
+[
+  {
+    "model": "api.category",
+    "pk": 1,
+    "fields": {
+      "name": "Huiles Moteur",
+      "description": "Huiles moteur de différentes viscosités"
+    }
+  },
+  {
+    "model": "api.product",
+    "pk": 101,
+    "fields": {
+      "name": "Huile Moteur 5W30 5L",
+      "description": "Huile moteur synthétique 5W30 - 5 litres",
+      "price": "29.99",
+      "stock": 10,
+      "category": 1,
+      "is_active": true,
+      "image": "huile_5w30.jpg"
+    }
+  },
+  {
+    "model": "api.product",
+    "pk": 102,
+    "fields": {
+      "name": "Filtre à huile",
+      "description": "Filtre à huile haute qualité",
+      "price": "9.99",
+      "stock": 20,
+      "category": 1,
+      "is_active": true,
+      "image": "filtre_huile.jpg"
+    }
+  },
+  {
+    "model": "api.product",
+    "pk": 103,
+    "fields": {
+      "name": "Plaquettes de frein avant",
+      "description": "Jeu de plaquettes de frein avant",
+      "price": "49.99",
+      "stock": 15,
+      "category": 1,
+      "is_active": true,
+      "image": "plaquettes_frein.jpg"
+    }
+  }
+]
